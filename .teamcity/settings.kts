@@ -34,6 +34,8 @@ project {
 object Build : BuildType({
     name = "Build"
 
+    artifactRules = "target/plaindoll-*.jar"
+
     params {
         password("env.NEXUS_PASSWORD", "credentialsJSON:8c3bbfd7-4188-427c-8748-68b39593a41c")
         param("env.NEXUS_USERNAME", "admin")
