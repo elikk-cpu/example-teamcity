@@ -20,7 +20,9 @@ public class Welcomer {
     public String saySome() {
         return "something in the way";
     }
-
+    /**
+ * Returns an additional reply addressed to the hunter.
+ */
     public String sayReply() {
         return "May the moon guide you, good hunter.";
     }
